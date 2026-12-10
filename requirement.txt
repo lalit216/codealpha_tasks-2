@@ -1,0 +1,5 @@
+
+pandas : Data reading and analysis
+matplotlib : Creating charts
+scipy : Statistical hypothesis testing
+pathlib : Built-in Python module for file paths; no installation needed
